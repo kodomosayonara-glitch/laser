@@ -1,0 +1,7 @@
+
+# Android-обёртка
+app/node_modules/
+app/www/
+*.keystore
+*.jks
+keystore-secrets.txt

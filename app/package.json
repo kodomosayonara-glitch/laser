@@ -1,0 +1,16 @@
+{
+  "name": "lasertag-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лазертаг: Android-обёртка веб-игры",
+  "scripts": {
+    "prepare-www": "node scripts/prepare-www.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}
